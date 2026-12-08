@@ -1,9 +1,9 @@
 # Best AI Shorts Formula — Lock Hook, Caption & Retention
+[![make.fun · u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![rank](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/Houyuang/best-ai-shorts-formula/rank.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![reward](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/Houyuang/best-ai-shorts-formula/reward.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://github.com/Houyuang/best-ai-shorts-formula)
-[![entry](https://img.shields.io/badge/entry-278_chars-brightgreen)](https://github.com/Houyuang/best-ai-shorts-formula)
-[![license](https://img.shields.io/badge/license-MIT-green)](https://github.com/Houyuang/best-ai-shorts-formula/blob/main/LICENSE)
-[![pool](https://img.shields.io/badge/pool-u--jackxyz72--best--ai--shorts--formula--lock--hook--caption--8be1c703-orange)](https://github.com/Houyuang/best-ai-shorts-formula)
+
 
 A 278-character formula for making AI Shorts of 60 seconds or under — hook lock,
 caption system, retention beat map and tool chain — applied beat by beat to one
